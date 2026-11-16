@@ -51,7 +51,7 @@ in
     gost
     firefox
     zellij
-	asciidoctor
+    asciidoctor
 
     nixfmt
     nixd
@@ -122,6 +122,7 @@ in
     settings = {
       user.name = "Dr-helicopter";
       user.email = "hashmya1@gmail.com";
+      init.defaultBranch = "trunk";
     };
   };
 
@@ -138,7 +139,7 @@ in
   xdg.configFile."mimeapps.list".force = true;
   xdg.mimeApps = {
     enable = true;
-    defaultApplications. "inode/directory" = [ "fff.desktop" ];
+    defaultApplications."inode/directory" = [ "fff.desktop" ];
   };
 
   programs.mpv = {

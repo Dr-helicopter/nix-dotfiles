@@ -55,6 +55,7 @@
             ./home.nix
             ./device-specific/Gandalf.nix
             #./non-nixos.nix
+            #./device-specific/smanpl.stuff.nix
           ];
           extraSpecialArgs = {
             inherit nixgl;

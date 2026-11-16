@@ -76,16 +76,16 @@ Scope {
 					ctx.beginPath()
 					ctx.moveTo(0, 0)
 					ctx.lineTo(width, 0)
-					ctx.lineTo(width - 26, height)
-					ctx.lineTo(26, height)
+					ctx.lineTo(width - 29, height)
+					ctx.lineTo(29, height)
 					ctx.closePath()
 					ctx.fill()
 
 					ctx.beginPath()
-					ctx.moveTo(0, 0)
-					ctx.lineTo(26, height)
-					ctx.lineTo(width - 26, height)
-					ctx.lineTo(width, 0)
+					ctx.moveTo(0, -3)
+					ctx.lineTo(29, height)
+					ctx.lineTo(width - 29, height)
+					ctx.lineTo(width, -3)
 
 					ctx.strokeStyle = "#24dfc4"
 					ctx.lineWidth = 5
@@ -187,23 +187,23 @@ Scope {
 
                     if (left && top) {
                         ctx.moveTo(0, 0)
-                        ctx.lineTo(w, 0)
-                        ctx.lineTo(w - 20, h)
+                        ctx.lineTo(w-5, 0)
+                        ctx.lineTo(w - 25, h)
                         ctx.lineTo(0, h)
                     } else if (!left && top) {
                         ctx.moveTo(w, 0)
-                        ctx.lineTo(0, 0)
-                        ctx.lineTo(20, h)
+                        ctx.lineTo(5, 0)
+                        ctx.lineTo(25, h)
                         ctx.lineTo(w, h)
                     } else if (left && !top) {
                         ctx.moveTo(0, h)
-                        ctx.lineTo(w, h)
-                        ctx.lineTo(w - 20, 0)
+                        ctx.lineTo(w - 5 , h)
+                        ctx.lineTo(w - 25, 0)
                         ctx.lineTo(0, 0)
                     } else {
                         ctx.moveTo(w, h)
-                        ctx.lineTo(0, h)
-                        ctx.lineTo(20, 0)
+                        ctx.lineTo(5, h)
+                        ctx.lineTo(25, 0)
                         ctx.lineTo(w, 0)
                     }
 
@@ -214,20 +214,20 @@ Scope {
 
                     if (left && top) {
                         ctx.moveTo(0, h)
-                        ctx.lineTo(w - 20, h)
-                        ctx.lineTo(w, 0)
+                        ctx.lineTo(w - 25, h)
+                        ctx.lineTo(w, -5)
                     } else if (!left && top) {
                         ctx.moveTo(w, h)
-                        ctx.lineTo(20, h)
-                        ctx.lineTo(0, 0)
+                        ctx.lineTo(25, h)
+                        ctx.lineTo(0, -5)
                     } else if (left && !top) {
                         ctx.moveTo(0, 0)
-                        ctx.lineTo(w - 20, 0)
-                        ctx.lineTo(w, h)
+                        ctx.lineTo(w - 25, 0)
+                        ctx.lineTo(w, h+5)
                     } else {
                         ctx.moveTo(w, 0)
-                        ctx.lineTo(20, 0)
-                        ctx.lineTo(0, h)
+                        ctx.lineTo(25, 0)
+                        ctx.lineTo(0, h+5)
                     }
 
                     ctx.strokeStyle = cornerPanel.accentColor

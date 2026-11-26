@@ -2523,6 +2523,12 @@ c.window.transparent = False
 keybindings.add_bindings(config)
 
 
+c.fileselect.handler = "external"
+c.fileselect.single_file.command = ["foot", '--app-id=floating-foot', "fff", "-qt-s", "{}"]
+c.fileselect.multiple_files.command = ["foot", '--app-id=floating-foot', "fff", "-qt-s", "{}"]
+
+
+
 config.unbind("q")
 for key, url in tables.quick_access_table.items():
 	config.bind(f"qq{key}", f"open -t {url}")

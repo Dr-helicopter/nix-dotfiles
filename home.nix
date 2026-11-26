@@ -71,6 +71,7 @@ in
     ./moduals/wayland-screenshot.nix
     #./moduals/unity.nix
     ./scripts.nix
+    ./moduals/haskell.nix
   ];
 
   home.file = {

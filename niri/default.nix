@@ -6,8 +6,13 @@
 
     quickshell
     swaybg
-    niri
+    wl-clipboard
+	niri
   ];
+
+  programs.zsh.shellAliases = { cw = "wl-copy"; };
+
+
   home.file.".config/niri/config.kdl".text =
     builtins.replaceStrings
       [

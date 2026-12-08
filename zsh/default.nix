@@ -1,4 +1,4 @@
-{ pkgs, theme, ... }: {
+{ pkgs, ... }: {
   programs.zsh = {
     enable = true;
     autosuggestion.enable = true;
@@ -8,7 +8,9 @@
     };
 
     setOptions = [
-      "EXTENDED_GLOB"
+      #"EXTENDED_GLOB"
+      "correctall"
+      "autocd"
     ];
 
     initContent = ''

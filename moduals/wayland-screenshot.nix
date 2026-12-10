@@ -15,15 +15,15 @@
         save_path="$HOME/Pictures/Screenshots"
         filename="$(date +'%Y.%m.%d-%a-%R:%S.grimshot.png')"
 
+        mkdir -p "$save_path"
         case "''${1:-}" in
         	-s)
-        		grim -g "$(slurp)" - | swappy -f -
+        		grim -g "$(slurp)" - | swappy -f - -o "$save_path/$filename"
         		;;
         	-f)
-        		grim - | swappy -f -
+        		grim - | swappy -f - -o "$save_path/$filename"
         		;;
         	*)
-        		mkdir -p "$save_path"
         		grim "$save_path/$filename"
         		;;
         esac

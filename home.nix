@@ -52,6 +52,7 @@ in
     firefox
     zellij
     asciidoctor
+    bat
 
     nixfmt
     nixd

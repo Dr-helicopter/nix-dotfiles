@@ -35,6 +35,7 @@
   ];
 
   home.file.".config/qutebrowser/config.py".source = ./config.py;
+  home.file."redirect-element.tmp.fix".source = ./redirect-element.tmp.fix.py;
   xdg.mimeApps. defaultApplications = {
     "x-scheme-handler/http" = [ "org.qutebrowser.qutebrowser.desktop" ];
     "x-scheme-handler/https" = [ "org.qutebrowser.qutebrowser.desktop" ];

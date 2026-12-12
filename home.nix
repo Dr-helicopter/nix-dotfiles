@@ -34,6 +34,8 @@ in
 
     nerd-fonts.mononoki
     nerd-fonts.terminess-ttf
+	vazirmatn
+	kawkab-mono-font
     ayugram-desktop
     godot
     fastfetch
@@ -173,11 +175,11 @@ in
         let
           font-family = "Mononoki Nerd Font Mono";
         in
-        {
-          font = "${font-family}:style=Regular:size=${foot-font-size}";
-          font-bold = "${font-family}:style=Bold:size=${foot-font-size}";
-          font-italic = "${font-family}:style=Italic:size=${foot-font-size}";
-          font-bold-italic = "${font-family}:style=BoldItalic:size=${foot-font-size}";
+        { 
+          font = "${font-family}:style=Regular:size=${foot-font-size}, Kawkab Mono:style=Regular";
+          font-bold = "${font-family}:style=Bold:size=${foot-font-size}, Kawkab Mono:style=Regular";
+          font-italic = "${font-family}:style=Italic:size=${foot-font-size}, Kawkab Mono:style=Regular";
+          font-bold-italic = "${font-family}:style=BoldItalic:size=${foot-font-size}, Kawkab Mono:style=Regular";
           dpi-aware = true;
         };
       cursor = {

@@ -2554,4 +2554,3 @@ def yt_mpv(url: str):
 
     subprocess.Popen(args)
 
-config.sources("redirect-element.tmp.fix.py")

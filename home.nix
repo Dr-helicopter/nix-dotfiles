@@ -5,10 +5,6 @@
   theme,
   ...
 }:
-
-let
-  foot-font-size = if machine == "nixman" then "15" else "10";
-in
 {
   home.username = "helic";
   home.homeDirectory = "/home/helic";
@@ -54,6 +50,12 @@ in
     firefox
     zellij
     asciidoctor
+	poppler-utils
+	qpdf
+	imagemagick
+
+	aspell
+	aspellDicts.en
     bat
 
     nixfmt
@@ -173,13 +175,14 @@ in
     settings = {
       main =
         let
+          foot-font-size = if machine == "nixman" then "15" else "10";
           font-family = "Mononoki Nerd Font Mono";
         in
         { 
-          font = "${font-family}:style=Regular:size=${foot-font-size}, Kawkab Mono:style=Regular";
-          font-bold = "${font-family}:style=Bold:size=${foot-font-size}, Kawkab Mono:style=Regular";
-          font-italic = "${font-family}:style=Italic:size=${foot-font-size}, Kawkab Mono:style=Regular";
-          font-bold-italic = "${font-family}:style=BoldItalic:size=${foot-font-size}, Kawkab Mono:style=Regular";
+          font = "${font-family}:style=Regular:size=${foot-font-size}";
+          font-bold = "${font-family}:style=Bold:size=${foot-font-size}";
+          font-italic = "${font-family}:style=Italic:size=${foot-font-size}";
+          font-bold-italic = "${font-family}:style=Bold Italic:size=${foot-font-size}";
           dpi-aware = true;
         };
       cursor = {

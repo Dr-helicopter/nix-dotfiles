@@ -354,6 +354,8 @@ binds {
     // `niri msg action do-something`.
 
 	Mod+C		{ spawn "foot"; }
+	Mod+Shift+C { spawn-sh "niri msg action spawn -- foot && sleep 0.05 && niri msg action consume-or-expel-window-left"; }
+
     Mod+B		{ spawn "qutebrowser"; }
     Mod+Shift+B	{ spawn "firefox"; }
     Mod+Space	{ spawn "menu"; }
@@ -434,8 +436,6 @@ binds {
     Mod+Shift+H	{ move-column-to-first; }
     Mod+Shift+L	{ move-column-to-last; }
 
-    // Mod+Shift+Ctrl+Left  { move-workspace-to-monitor-left; }
-    // ...
 
 
     Mod+Shift+U { move-workspace-down; }

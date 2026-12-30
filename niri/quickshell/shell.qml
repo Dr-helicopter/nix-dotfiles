@@ -81,15 +81,24 @@ Scope {
 					ctx.closePath()
 					ctx.fill()
 
+					ctx.strokeStyle = "#24dfc4"
+					ctx.lineWidth = 3
 					ctx.beginPath()
 					ctx.moveTo(0, -3)
 					ctx.lineTo(29, height)
+					ctx.lineWidth = 8
 					ctx.lineTo(width - 29, height)
+					ctx.lineWidth = 3
 					ctx.lineTo(width, -3)
-
-					ctx.strokeStyle = "#24dfc4"
-					ctx.lineWidth = 5
 					ctx.stroke()
+					ctx.closePath()
+					ctx.lineWidth = 5
+
+					ctx.beginPath()
+					ctx.moveTo(29, height)
+					ctx.lineTo(width - 29, height)
+					ctx.stroke()
+					ctx.closePath()
 				}
 			}
 
@@ -123,7 +132,7 @@ Scope {
         }
 
         readonly property real targetWidth:
-            Math.max(20, cornerText.implicitWidth + 28)
+            Math.max(20, cornerText.implicitWidth + 23)
 
 		readonly property string file_tag: input_tag ? input_tag : corner
 
@@ -212,27 +221,36 @@ Scope {
 
                     ctx.beginPath()
 
+                    ctx.strokeStyle = cornerPanel.accentColor
+                    ctx.lineWidth = 5
+
                     if (left && top) {
                         ctx.moveTo(0, h)
                         ctx.lineTo(w - 25, h)
+						ctx.stroke()
                         ctx.lineTo(w, -5)
+                    	ctx.lineWidth = 3
                     } else if (!left && top) {
                         ctx.moveTo(w, h)
                         ctx.lineTo(25, h)
+						ctx.stroke()
                         ctx.lineTo(0, -5)
+                    	ctx.lineWidth = 3
                     } else if (left && !top) {
                         ctx.moveTo(0, 0)
                         ctx.lineTo(w - 25, 0)
+						ctx.stroke()
                         ctx.lineTo(w, h+5)
+                    	ctx.lineWidth = 3
                     } else {
                         ctx.moveTo(w, 0)
                         ctx.lineTo(25, 0)
+						ctx.stroke()
                         ctx.lineTo(0, h+5)
+                    	ctx.lineWidth = 3
                     }
 
-                    ctx.strokeStyle = cornerPanel.accentColor
-                    ctx.lineWidth = 5
-                    ctx.stroke()
+                	ctx.stroke()
                 }
 
                 Connections {
@@ -260,11 +278,15 @@ Scope {
                 anchors.top: parent.top
                 anchors.bottom: parent.bottom
 
-                anchors.leftMargin: cornerPanel.isLeft ? 4 : 0
-                anchors.rightMargin: cornerPanel.isLeft ? 0 : 4
+                //anchors.leftMargin: cornerPanel.isLeft ? 4 : 0
+                //anchors.rightMargin: cornerPanel.isLeft ? 0 : 4
 
                 text: textFile.text().trim()
                 color: cornerPanel.accentColor
+
+				leftPadding: text.length > 0 ? 6 : 0
+				rightPadding: text.length > 0 ? 6 : 0
+
 
                 font.pixelSize: 20
                 font.bold: true

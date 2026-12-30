@@ -7,6 +7,7 @@ alias out='niri msg action quit'
 alias rr='rm -r'
 alias ee=nvim
 alias sd=sudo
+alias sdrr='sudo rm'
 alias cdz='cd ..'
 alias ccd='mkdir -p'
 alias x='~/scripts/open.sh'
